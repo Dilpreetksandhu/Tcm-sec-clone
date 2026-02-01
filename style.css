@@ -1,0 +1,469 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  
+  font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont,
+                   'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell,
+                   'Open Sans', 'Helvetica Neue', sans-serif;
+    
+}
+
+ /* same as navbar height */ 
+
+.hero {
+  height: 85vh;
+  background-image: url("./hacking-cover-page.png");
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  padding-top: 60px; /* same as navbar height */
+}
+
+
+/* NAVBAR */
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;  
+  display: flex;              /* ⭐ REQUIRED */
+  align-items: center;
+  width: 100%;
+  padding: 0px 20px;
+  background-color: black;
+  
+       /* 👈 fixed width */
+  height: 60px; 
+}
+
+/* LOGO */
+.logo {
+  display: flex;
+  align-items: center;
+  margin-left: 130px;
+}
+
+.logo img {
+  height: 50px;        /* 👈 adjust size here */
+  width: auto;         /* keeps aspect ratio */
+}
+
+/* LINKS */
+.links {
+  margin-left: auto;          /* ⭐ pushes links right */
+  display: flex;
+  gap: 3px;
+  flex-wrap: wrap;            /* ⭐ prevents overflow */
+  margin-right: 160px;
+  
+}
+
+.links a {
+  text-decoration: none;
+  color: white;
+  font-weight: 300;
+  font-size: 14px;
+  white-space: nowrap;        /* ⭐ prevents breaking */
+  padding: 4px 10px;
+  justify-content: center;
+}
+
+.links a:hover {
+  text-decoration: underline;
+}
+
+.frontpage-para {
+  position: absolute;
+  top: 35%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  color: white;
+  font-size: xx-large;
+  font-weight: 700;
+}
+
+.subheading p{
+  position: absolute;
+  top: 48%;
+  left: 50%;
+  transform: translateX(-50%);
+  text-align: center;
+  color: white;
+  font-size: 30px;
+  font-weight: large;
+}
+
+.para p{
+  position: absolute;
+  top: 58%;
+  left: 50%;
+  transform: translate(-50%,-50%);
+  text-align: center;
+  color: white;
+  font-size: 20px;
+  padding-top: 40px;
+  font-weight: 300;
+}
+
+.hero-buttons{
+  position: absolute;
+top: 72%;
+left: 50%;
+transform: translateX(-50%);
+display: flex;
+gap: 20px;
+z-index: 2;
+}
+
+.btn {
+  text-decoration: none;
+  padding: 14px 40px;
+  font-size: 15px;
+  font-weight: 600;
+  border-radius: 30px;
+  transition: all 0.25s ease;
+  border-color: #f12e6c;
+  cursor: pointer;
+}
+
+/* PRIMARY */
+.btn-primary {
+  background-color: #f12e6c;
+  color: white;
+}
+
+/* SECONDARY */
+.btn-secondary {
+  background-color: #f12e6c;
+  color: white;
+}
+
+.descript{
+  color: black;
+  font-size: 23px;
+  text-align: center;
+  margin-top: 22px;
+}
+
+.descript-para p{
+  color: black;
+  text-align: center;
+  font-size: medium;
+  margin-top: 10px;
+  margin-bottom: 20px;
+}
+
+.descript-buttons{
+  display: flex;
+justify-content: center;   /* ⭐ centers buttons */
+align-items: center;
+gap: 6px;
+
+margin: 0 auto 40px;       /* ⭐ centers container */
+width: 100%;         
+  
+}
+
+.blackb {
+  background-color: black;
+  color: white;
+  padding: 15px 8cqw;
+  font-size: 15px;
+  border-radius: 30px;
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.greyb {
+  background-color: gray;
+  color: white;
+  padding: 15px 80px;
+  font-size: 15px;
+  border-radius: 30px;
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.course{
+  font-weight: medium;
+  color: rgb(53, 52, 52);
+  text-align: center;
+  font-size: 25px;
+  padding: 40px 20px;
+  text-align: center;
+  border-color: antiquewhite;
+  top:150%;
+}
+
+.course-cards{
+  display: grid;
+grid-template-columns: repeat(3, minmax(0, 1fr));
+gap: 12px;                 /* 👈 this WILL work now */
+justify-items: stretch;
+text-align: center; 
+}
+
+.course-cards > div {
+  width: 100%;
+  max-width: 100%; 
+  background-color: #fff;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.course-cards > div:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.15);
+}
+
+.inst-details {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0 16px 16px;
+}
+
+.instructor-img {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background-color: #ddd; /* placeholder */
+}
+
+.instrucor-name {
+  font-size: 13px;
+  font-weight: 500;
+  color: #206ad9;
+}
+
+.course-img{
+  width: 100%;
+height: 200px;
+object-fit: contain;
+overflow: hidden;
+
+}
+
+.course-heading {
+  font-size: 18px;
+  font-weight: 600;
+  margin: 16px 16px 8px;
+  color: #111;
+}
+
+.course-cards p {
+  font-size: 14px;
+  color: #444;
+  line-height: 1.5;
+  margin: 0 16px 16px;
+}
+
+.second-section{
+  background-color: #f5f4f7;
+  padding: 20px 230px;
+}
+
+.subscribe-wrapper {
+  display: flex;
+  justify-content: center;
+  margin-top: 40px;
+}
+
+.Certifications{
+  text-align: center;
+  background-color: black;
+  color: white;
+  font-size: 20px;
+  padding: 15px 15px;
+}
+
+.certi-heading{
+  padding: 10px 10px;
+}
+
+.certi-para{
+  padding: 10px 240px;
+  font-size: 16px;
+}
+
+.certi-buttons{
+  display: flex;
+  justify-content: center;
+  margin-top: 40px;
+  gap:4px;
+  margin-bottom: 40px;
+  cursor: pointer;
+}
+
+.third-section{
+  background-color: #f5f4f7;
+  padding: 20px 200px;
+  justify-content: center;
+}
+
+.fourth-section{
+  background-color: #f5f4f7;
+  padding: 20px 200px;
+  justify-content: center;
+}
+
+.fourth-section .course-img{
+  background-color: #111;
+}
+
+.fifth-section{
+  background-color: #111;
+  color:#fff;
+  height:200px;
+  display:flex;
+}
+
+.fifth-section nav{
+  display: flex;
+  flex-direction: column;
+  
+} 
+
+.fifth-section a{
+  color:#fff;
+  text-decoration: none;
+  padding-bottom: 4px;
+}
+
+.fifth-section a:hover{
+  text-decoration: underline;
+}
+
+.fifth-section p{
+  font-size: 16px;
+}
+
+.nav1{
+  padding-left: 200px;
+  padding-top: 17px;
+  font-size: 14px;
+  
+}
+
+.nav2{
+  padding-left: 600px;
+  padding-top: 17px;
+  font-size: 14px;
+  padding-bottom: 10px;
+}
+
+@media (max-width: 1024px) {
+  .course-cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .course-cards {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ===========================
+   Minimal Responsive Fixes
+   =========================== */
+
+/* Tablets (≤1024px) */
+@media (max-width: 1024px) {
+  .course-cards {
+    grid-template-columns: repeat(2, 1fr); /* 2 cards per row */
+  }
+  .certi-para {
+    padding: 10px 10%; /* reduce side padding */
+  }
+}
+
+/* Small tablets & large phones (≤768px) */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    height: auto;
+    padding: 10px;
+  }
+  .links {
+    flex-direction: column;
+    margin: 10px 0;
+    gap: 8px;
+  }
+  .hero-buttons {
+    flex-direction: column;
+    gap: 12px;
+  }
+  .btn {
+    width: 80%;
+    margin: 0 auto;
+  }
+  .course-cards {
+    grid-template-columns: 1fr; /* single column */
+  }
+  .second-section,
+  .third-section,
+  .fourth-section {
+    padding: 20px 8%; /* narrower padding */
+  }
+  .fifth-section {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+  }
+  .nav1, .nav2 {
+    padding: 10px 0;
+  }
+}
+
+/* Small phones (≤400px) */
+@media (max-width: 400px) {
+  .frontpage-para h1 {
+    font-size: 22px; /* shrink hero heading */
+  }
+  .subheading p {
+    font-size: 16px;
+  }
+  .para p {
+    font-size: 14px;
+    padding: 0 5px;
+  }
+  .course-heading {
+    font-size: 16px;
+  }
+  .course-cards p {
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 600px) {
+  .btn,
+  .blackb,
+  .greyb {
+    width: 100%;
+    max-width: 280px;
+  }
+
+  .descript-buttons,
+  .certi-buttons {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+}
+
+/* Hide hero text on small screens */
+@media (max-width: 768px) {
+  .frontpage-para,
+  .subheading,
+  .para {
+    display: none;
+  }
+}
+
